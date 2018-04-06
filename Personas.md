@@ -11,7 +11,7 @@
 
 | Persona 2||
 | --- | --- |
-| Name | Maxine |
+| Name | Erika |
 | Last Name | Mustermann |
 | Age | 22 |
 | Nationality | German | 
