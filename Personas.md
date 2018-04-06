@@ -45,6 +45,6 @@
 | Name | Nicholas |
 | Last Name | Sin |
 | Nationality | Deutsch | 
-| Expectations | easy to use, simplifying processes, easy way to contact his faculty |
+| Expectations | easy to use, simplifying processes, easy way to contact his faculty, forum to exchange experiences and ideas |
 | Motivation | uncomplicated administration of data, easy to use, overview of student data like timetables, "support" | 
 | Technical Background | Doesn't use a smartphone | 
