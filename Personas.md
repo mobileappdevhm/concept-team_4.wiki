@@ -11,7 +11,7 @@
 
 | Persona 2||
 | --- | --- |
-| Name | Max |
+| Name | Maxine |
 | Last Name | Mustermann |
 | Age | 22 |
 | Nationality | German | 
