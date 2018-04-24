@@ -6,18 +6,19 @@
 | Nationality | French | 
 | Expectations | App in multiple languages (french), easy usability, organisation |
 | Motivation | Register for interesting courses, organisation | 
-| Technical Background | IOS User |
+| Technical Background | IOS User, uses his smartphone a lot |
  
 
 | Persona 2||
 | --- | --- |
-| Name | Erika |
-| Last Name | Mustermann |
-| Age | 22 |
-| Nationality | German | 
+| Name | Meg |
+| Last Name | Griffin |
+| Age | 21 |
+| Nationality | US | 
+| Profession | Student | 
 | Expectations | App gets updated, easy to use (minimalist design), works together with his timetable (rooms, faculty, location...) |
 | Motivation | Wants to visit relevant courses in English to gain better English knowledge | 
-| Technical Background | iOS User, uses his smartphone a lot | 
+| Technical Background | iOS User | 
 
 
 | Persona 3||
