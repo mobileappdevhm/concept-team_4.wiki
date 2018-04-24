@@ -1,8 +1,8 @@
 | Persona 1||
 | --- | --- |
-| Name | Vo |
-| Last Name | Thei |
-| Age | 20 |
+| Name | Luis |
+| Last Name | Babineaux |
+| Age | 25 |
 | Nationality | French | 
 | Expectations | App in multiple languages (french), easy usability, organisation |
 | Motivation | Register for interesting courses, organisation | 
@@ -17,7 +17,7 @@
 | Nationality | German | 
 | Expectations | App gets updated, easy to use (minimalist design), works together with his timetable (rooms, faculty, location...) |
 | Motivation | Wants to visit relevant courses in English to gain better English knowledge | 
-| Technical Background | Android user | 
+| Technical Background | iOS User, uses his smartphone a lot | 
 
 
 | Persona 3||
