@@ -49,6 +49,6 @@
 | Last Name | Müller |
 | Age | 61 |
 | Nationality | German | 
-| Expectation | easy to use, overview (registered students), simplifying processes, easy way to contact his faculty, forum to exchange experiences and ideas |
+| Expectation | easy to use, overview (registered students), easy way to contact his faculty, forum to exchange experiences and ideas |
 | Motivation | offer a course in english for exchange students, uncomplicated administration of data | 
 | Technical Background | Doesn't use a smartphone | 
