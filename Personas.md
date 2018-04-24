@@ -4,7 +4,8 @@
 | Last Name | Babineaux |
 | Age | 25 |
 | Nationality | French | 
-| Expectations | App in multiple languages (french), easy usability, organisation |
+| Profession | Student |
+| Expectations | App in multiple languages (french), easy usability, organisation, map locations |
 | Motivation | Register for interesting courses, organisation | 
 | Technical Background | IOS User, uses his smartphone a lot |
  
@@ -16,9 +17,9 @@
 | Age | 21 |
 | Nationality | US | 
 | Profession | Student | 
-| Expectations | App gets updated, easy to use (minimalist design), works together with his timetable (rooms, faculty, location...) |
+| Expectations | Improving her skills in programming, easy to use (minimalistic design), works together with her timetable (rooms, faculty, location...) |
 | Motivation | Wants to visit relevant courses in English to gain better English knowledge | 
-| Technical Background | iOS User | 
+| Technical Background | Android User (old model), not enough storage, rarely smartphone usage | 
 
 
 | Persona 3||
