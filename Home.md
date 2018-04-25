@@ -6,3 +6,5 @@ You can find our presentation [here](https://docs.google.com/presentation/d/1-1c
 
 With this link you could try our interactive Hi-Fi Prototype on Figma:
 [High Fidelity](https://www.figma.com/proto/XdJvh6hd5yNdlAMokozjwUXH/CiE?scaling=contain&node-id=1%3A11)
+
+[Landscape](https://www.figma.com/proto/XdJvh6hd5yNdlAMokozjwUXH/CiE?node-id=199%3A2&scaling=contain)
